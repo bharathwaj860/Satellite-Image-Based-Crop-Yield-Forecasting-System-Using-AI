@@ -1,0 +1,3 @@
+Empty-Field
+Flooded-field
+Rice-field
